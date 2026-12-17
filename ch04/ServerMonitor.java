@@ -10,7 +10,8 @@ public class ServerMonitor {
         // SLA 기준값은 변하지 않는 상수(final)로 선언하는 것이 좋다.
         Scanner sc = new Scanner(System.in);
         System.out.println("SLA 기준값을 정해 주십시오: ");
-        final int SLA_THRESHOLD = sc.nextInt(); 
+        final int SLA_THRESHOLD = sc.nextInt();
+        sc.close();
 
         int totalTime = 0;          // 평균 계산용 합계
         int violationCount = 0;     // SLA 위반 서버 카운트
